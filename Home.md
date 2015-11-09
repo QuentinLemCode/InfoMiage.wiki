@@ -49,10 +49,9 @@ Avancée dans le développement de la partie administration
 
 Avancée dans le développement de la partie front-end :
 - Intégration d'un template
-- Adaptation du template
+- Adaptation du template en respectant la notion de blocks propre à Symfony
 - Récupération des articles avec la notion d'entité de Symfony 2
-
-
+Le template choisi initialement (MaterializeCSS) a été remplacé par un template basé sur Bootstrap, ce dernier étant plus adapté aux besoins de l'application et disposant d'une ergonomie plus optimale.
 
 
 
