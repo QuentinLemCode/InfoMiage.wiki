@@ -71,7 +71,7 @@ Finition de la partie front-office :
 - Ajout du menu
 
 ## Présentation et soutenance
-La présentation du projet a eu lieu le lundi 30 novembre 2015 à l'Université d'Evry Val d'Essonne. Le support de présentation est disponible au sein du dépôt git par [ce lien](https://github.com/Worlor/InfoMiage/AJOUTERLIEN).
+La présentation du projet a eu lieu le lundi 30 novembre 2015 à l'Université d'Evry Val d'Essonne. Le support de présentation est disponible au sein du dépôt git par [ce lien](https://github.com/Worlor/InfoMiage/blob/master/wiki/Projet%20R%26D%20-%20InfoMiage.pptx).
 
 
 
