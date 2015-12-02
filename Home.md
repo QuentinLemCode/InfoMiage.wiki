@@ -1,11 +1,11 @@
 # Bienvenue dans le Wiki du projet InfoMiage
 <em>Projet réalisé par des étudiants de Master 2 de l'Université Paris-Saclay</em>
 
-##Contexte
+## Contexte
 
 Le projet Info Miage est réalisé dans le cadre du projet recherche et développement du master 2 MIAGE.
 
-##Objectif
+## Objectif
 
 Le projet InfoMiage doit aboutir à un site vitrine référence pour les MIAGEs de France, apportant des informations intéressantes pour les Miagistes eux mêmes mais également pour les personnes extérieurs intéressées par la formation MIAGE. Ces informations seront contenues dans des articles mis en avant sur la page principale du site. 
 
@@ -15,7 +15,7 @@ Le site sera responsive design c'est à dire qu'il sera accessible sur tous les 
 
 Le site aura également la possibilité d'être évolutif avec des fonctions CMS intégrés pour l'administrateur comme la création d'une page et l'ajout de la référence de la page au menu.
 
-##Phases d'avancement du projet
+## Phases d'avancement du projet
 
 ### Phase 1 - Etude et choix technologiques
 
@@ -29,7 +29,7 @@ Pour la partie front-office, nous avons décidé de se baser sur le template Mod
 
 ### Phase 2 - Développement
 
-`**Période 12/10 - 01/11**`
+### Période 12/10 - 01/11
 
 Apprentissage du framework Symfony 2 et de Sonata.
 
@@ -44,7 +44,7 @@ Avancée dans le développement de la partie front-end :
 - Choix de template 
 - Choix de présentation à adapter 
 
-`**Période 01/11 - 25/11**`
+### Période 01/11 - 25/11
 
 Avancée dans le développement de la partie administration, intégration de la :
 - Gestion de la création de page
@@ -57,7 +57,7 @@ Avancée dans le développement de la partie front-end :
 - Récupération des articles avec la notion d'entité de Symfony 2
 Le template choisi initialement (MaterializeCSS) a été remplacé par un template basé sur Bootstrap (Modern Business), ce dernier étant plus adapté aux besoins de l'application et disposant d'une ergonomie plus optimale.
 
-`**Période 25/11 - Rendu du projet**`
+### Période 25/11 - Rendu du projet
 
 Finition de la partie administration :
 - Ajout d'import JS pour l'affichage de la gestion de la création de page
