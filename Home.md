@@ -70,7 +70,7 @@ Finition de la partie front-office :
 - Finition d'affichage concernant la liste des articles et l'affichage des posts (bordures, zone de commentaire...)
 - Ajout du menu
 
-La présentation du projet a eu lieu le lundi 30 novembre 2015 à l'Université d'Evry Val d'Essonne.
+La présentation du projet a eu lieu le lundi 30 novembre 2015 à l'Université d'Evry Val d'Essonne. Le support de présentation est disponible au sein du dépôt git.
 
 
 
