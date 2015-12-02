@@ -10,7 +10,6 @@ Le projet Info Miage est réalisé dans le cadre du projet recherche et dévelop
 Le projet Info Miage doit aboutir à un site vitrine référence pour les Miages de France, apportant des informations intéressantes pour les Miagistes eux mêmes mais également pour les personnes extérieurs intéressées par la formation MIAGE. Ces informations seront contenues dans des articles mis en avant sur la page principale du site. 
 
 Toute la gestion des articles sera possible via un accès administrateur.
-L'administrateur pourra également mettre en avant certains articles au sein d'un carroussel sur la page d'accueil du site.
 
 Le site sera responsive design c'est à dire qu'il sera accessible sur tous les supports : mobile, tablette, oridnateur.
 
@@ -25,6 +24,8 @@ Nous avons décidé d'utiliser le framework Symfony 2 afin de développer le sit
 Nous utilisons le logiciel SourceTree d'Atlassian pour git.
 
 Nous utiliserons SONATA pour la partie administration et CMS.
+
+Pour la partie front-office, nous avons décidé de se baser sur le template Modern Business, lui même basé sur bootstrap. Les pages HTML sont au format "twig" avec Symfony.
 
 ### Phase 2 - Développement
 
@@ -43,17 +44,33 @@ Avancée dans le développement de la partie front-end :
 - Choix de template 
 - Choix de présentation à adapter 
 
-`**Période 01/11 - ...**`
+`**Période 01/11 - 25/11**`
 
-Avancée dans le développement de la partie administration
+Avancée dans le développement de la partie administration, intégration de la :
+- Gestion de la création de page
+- Gestion utilisateurs
+- Gestion du menu
 
 Avancée dans le développement de la partie front-end :
 - Intégration d'un template
 - Adaptation du template en respectant la notion de blocks propre à Symfony
 - Récupération des articles avec la notion d'entité de Symfony 2
-Le template choisi initialement (MaterializeCSS) a été remplacé par un template basé sur Bootstrap, ce dernier étant plus adapté aux besoins de l'application et disposant d'une ergonomie plus optimale.
+Le template choisi initialement (MaterializeCSS) a été remplacé par un template basé sur Bootstrap (Modern Business), ce dernier étant plus adapté aux besoins de l'application et disposant d'une ergonomie plus optimale.
 
+`**Période 25/11 - Rendu du projet**`
 
+Finition de la partie administration :
+- Ajout d'import JS pour l'affichage de la gestion de la création de page
+- Des problèmes ont été rencontrés sur le menu qui seront prochainement résolu (Sonata n'ayant pas une documentation très fournie sur la gestion dynamique du menu, cela n'a pas pu être implémenté pour le moment)
+- Gestion des chemins absolus vers les pages
+- Création d'utilisateurs et d'articles de départ pour la présentation du projet
+
+Finition de la partie front-office :
+- Adaptation du template au format twig
+- Finition d'affichage concernant la liste des articles et l'affichage des posts (bordures, zone de commentaire...)
+- Ajout du menu
+
+La présentation du projet a eu lieu le lundi 30 novembre 2015 à l'Université d'Evry Val d'Essonne.
 
 
 
