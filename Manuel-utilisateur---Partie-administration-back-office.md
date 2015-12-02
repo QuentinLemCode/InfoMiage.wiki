@@ -11,7 +11,7 @@ Lors de cette création, il faut indiquer au minimum les informations suivantes 
 - Mot de passe
 - Civilité
 
-_INSERER SCREEN_
+![](https://github.com/Worlor/InfoMiage/blob/master/wiki/Back%20office/Cr%C3%A9ation%20utilisateur.png)
 
 ## Connexion au site d'administration
 
