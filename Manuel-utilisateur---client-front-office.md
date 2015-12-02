@@ -1,14 +1,5 @@
-### Sommaire
+## Connexion au site InfoMiage
 
-`1` Connexion au site InfoMiage
+## Consultation des articles
 
-`2` Consultation des articles
-
-`3` Commentaires
-
-
-### 1 - Connexion au site InfoMiage
-
-### 2 - Consultation des articles
-
-### 3 - Commentaires
+## Commentaires
