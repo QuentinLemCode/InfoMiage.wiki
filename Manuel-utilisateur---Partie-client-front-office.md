@@ -50,5 +50,5 @@ Une fois validé, l'affichage du commentaire dépendra des choix de modération 
 
 Ci-dessous une capture d'écran du formulaire de la zone de commentaire : 
 
-<img src="https://github.com/Worlor/InfoMiage/blob/master/wiki/Front%20office/Zone commentaires (format bureau).png" width="300">
+<img src="https://github.com/Worlor/InfoMiage/blob/master/wiki/Front%20office/Zone commentaires (format bureau).png" width="750">
 
