@@ -34,7 +34,7 @@ L'utilisateur pourra cliquer sur "InfoMiage" afin de revenir à l'accueil du sit
 
 ## Consulter les articles du site
 
-Un article est consultable en sélectionnant le bouton "Lire l'article" situé en dessous de celui-ci : 
+Un article est consultable en sélectionnant le bouton "Lire l'article" situé en dessous de celui-ci ou en cliquant sur son image : 
 
 <img src="https://github.com/Worlor/InfoMiage/blob/master/wiki/Front%20office/Accueil (format mobile).png" width="300">
 
