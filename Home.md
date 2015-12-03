@@ -1,5 +1,5 @@
 # Bienvenue dans le Wiki du projet InfoMiage
-<em>Projet réalisé Alexandre Bodin, Kévin Cot et Quentin Leméasle, étudiants en Master 2 MIAGE à l'Université Paris-Saclay</em>
+<em>Projet réalisé par Alexandre Bodin, Kévin Cot et Quentin Leméasle, étudiants en Master 2 MIAGE à l'Université Paris-Saclay</em>
 
 ## Contexte
 
