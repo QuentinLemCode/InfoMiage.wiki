@@ -52,10 +52,12 @@ Enfin, le second bloc permet le paramétrage de l'article, c'est à dire s'il se
 
 ## Modération des commentaires
 
+La gestion des commentaires est accessible en cliquant sur l'onglet 'Blog' puis sur la sous-partie 'Commentaires'. Cela dirige l'administrateur sur la page (voir image ci-dessous) contenant la liste des commentaires sur l'ensemble des articles du site InfoMiage.
 
+![](https://github.com/Worlor/InfoMiage/blob/master/wiki/Back%20office/Liste%20commentaires.png)
 
-## Création d'une page
+En cliquant sur un commentaire, il est possible de modérer ce dernier en modifiant les informations présentes dans l'image ci-dessous ou en le supprimant / désactivant.
 
-
+![](https://github.com/Worlor/InfoMiage/blob/master/wiki/Back%20office/Mod%C3%A9ration%20commentaires.png)
 
 
