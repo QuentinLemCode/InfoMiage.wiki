@@ -18,8 +18,6 @@ Il faut donc saisir son nom d'utilisateur suivi du mot de passe correspondant, p
 
 Cette gestion est possible en cliquant sur l'onglet 'Utilisateur' dans la barre de navigation. Cet onglet affiche la liste des utilisateurs présents en base de données et permet de créer de nouveaux utilisateurs. 
 
-_AJOUTER SCREEN LISTE USERS_
-
 Si l'on souhaite créer un nouvel utilisateur, il faut cliquer sur le bouton 'Ajouter', ce qui nous redirige vers une page contenant un formulaire de création utilisateur. 
 
 Lors de cette création, il faut indiquer au minimum les informations suivantes (voir image ci-dessous) :
@@ -31,8 +29,6 @@ Lors de cette création, il faut indiquer au minimum les informations suivantes 
 ![](https://github.com/Worlor/InfoMiage/blob/master/wiki/Back%20office/Cr%C3%A9ation%20utilisateur.png)
 
 Enfin, l'onglet 'Sécurité' permet l'attribution des droits en fonction du type d'utilisateur et un paramétrage avancé.
-
-_AJOUTER SCREEN SECURITE_
 
 ## Gestion des articles et publications
 
